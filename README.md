@@ -54,7 +54,7 @@ Saya adalah siswa Rekayasa Perangkat Lunak dari Indonesia yang senang membangun 
 
 ---
 
-# 🚀 Proyek Unggulan
+# 🚀 Project
 
 ## 🎮 Alderia
 
