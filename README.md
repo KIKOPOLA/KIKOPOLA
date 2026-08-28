@@ -6,27 +6,17 @@
 
 Saya adalah siswa Rekayasa Perangkat Lunak dari Indonesia yang senang membangun aplikasi web, mempelajari teknologi backend, dan mengembangkan berbagai proyek untuk meningkatkan kemampuan.
 
-<p>
-<a href="https://github.com/KIKOPOLA">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<a href="https://instagram.com/zercositshere">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-</p>
-
 </div>
 
 ---
 
 # 👨‍💻 Tentang Saya
 
-- 🎓 Siswa SMK jurusan Rekayasa Perangkat Lunak
-- 💻 Tertarik pada pengembangan Backend
-- 🌱 Sedang mempelajari Laravel, Flutter, PostgreSQL, REST API, dan Clean Architecture
-- 🚀 Senang membuat project untuk mengasah kemampuan
-- 🎮 Sedang mengembangkan **Alderia**, game berbasis browser
+* 🎓 Siswa SMK jurusan Rekayasa Perangkat Lunak
+* 💻 Tertarik pada pengembangan Backend
+* 🌱 Sedang mempelajari Laravel, Flutter, PostgreSQL, REST API, dan Clean Architecture
+* 🚀 Senang membuat project untuk mengasah kemampuan
+* 🎮 Sedang mengembangkan **Alderia**, game berbasis browser
 
 ---
 
@@ -36,19 +26,19 @@ Saya adalah siswa Rekayasa Perangkat Lunak dari Indonesia yang senang membangun 
 
 ### Bahasa Pemrograman
 
-<img src="https://skillicons.dev/icons?i=php,js,java,python,dart,html,css"/>
+<img src="https://skillicons.dev/icons?i=php,js,java,python,dart,html,css" />
 
 <br><br>
 
 ### Framework & Database
 
-<img src="https://skillicons.dev/icons?i=laravel,flutter,mysql,postgres,supabase"/>
+<img src="https://skillicons.dev/icons?i=laravel,flutter,mysql,postgres,supabase" />
 
 <br><br>
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 
 </div>
 
@@ -62,8 +52,8 @@ Game berbasis browser yang dibuat sebagai proyek eksperimen untuk mempelajari si
 
 **Teknologi**
 
-- Laravel
-- PostgreSQL
+* Laravel
+* PostgreSQL
 
 ---
 
@@ -73,8 +63,8 @@ Aplikasi marketplace berbasis web yang dikembangkan menggunakan Laravel.
 
 **Teknologi**
 
-- Laravel
-- PostgreSQL
+* Laravel
+* PostgreSQL
 
 ---
 
@@ -84,8 +74,8 @@ Aplikasi manajemen peminjaman aset berbasis web.
 
 **Teknologi**
 
-- PHP Native
-- MySQL
+* PHP Native
+* MySQL
 
 ---
 
@@ -95,8 +85,8 @@ Aplikasi pencatat lintas platform yang dikembangkan menggunakan Flutter dan Supa
 
 **Teknologi**
 
-- Flutter
-- Supabase
+* Flutter
+* Supabase
 
 ---
 
@@ -104,9 +94,17 @@ Aplikasi pencatat lintas platform yang dikembangkan menggunakan Flutter dan Supa
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KIKOPOLA&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KIKOPOLA&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&rank=false&cache_seconds=86400" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KIKOPOLA&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KIKOPOLA&layout=compact&theme=github_dark&hide_border=true&langs_count=8&count_private=false&cache_seconds=86400" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=KIKOPOLA&theme=github-dark&hide_border=true" />
 
 </div>
 
@@ -114,39 +112,35 @@ Aplikasi pencatat lintas platform yang dikembangkan menggunakan Flutter dan Supa
 
 # 📚 Sedang Dipelajari
 
-- Laravel Ecosystem
-- REST API
-- Flutter
-- PostgreSQL
-- Clean Architecture
-- Docker
-- Git Workflow
+* Laravel Ecosystem
+* REST API
+* Flutter
+* PostgreSQL
+* Clean Architecture
+* Docker
+* Git Workflow
 
 ---
 
 # 🎯 Target
 
-- ✅ Mengembangkan kemampuan Backend Development
-- ✅ Memahami arsitektur aplikasi yang baik
-- 🚧 Menyelesaikan proyek Alderia
-- 🚧 Mempelajari Docker dan CI/CD
-- 🚧 Berkontribusi pada proyek Open Source
+* ✅ Mengembangkan kemampuan Backend Development
+* ✅ Memahami arsitektur aplikasi yang baik
+* 🚧 Menyelesaikan proyek Alderia
+* 🚧 Mempelajari Docker dan CI/CD
+* 🚧 Berkontribusi pada proyek Open Source
 
 ---
 
 # 🌐 Hubungi Saya
 
-<p>
-
-<a href="https://github.com/KIKOPOLA">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
+<div align="center">
 
 <a href="https://instagram.com/zercositshere">
-<img src="https://skillicons.dev/icons?i=instagram"/>
+<img src="https://skillicons.dev/icons?i=instagram" />
 </a>
 
-</p>
+</div>
 
 ---
 
