@@ -1,6 +1,6 @@
 <div align="center">
 
-# Halo, saya Bintang 👋
+# Halo, saya Bintang 🤙
 
 ### Siswa Rekayasa Perangkat Lunak • Backend Developer
 
